@@ -1,1 +1,8 @@
-
+-- Pytorch
+--import torch
+-- Few libraries of pytorch
+-- pytorch working
+-- what is tensor
+	- Scalar
+ 	- Vector
+  	- Matrix
